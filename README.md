@@ -49,3 +49,5 @@ Hurry up and grab our Black Friday deals!
 
 🎁 [TemplateMonster | 55% OFF 🔥– All Premium Website Themes](https://www.templatemonster.com/sale/?sort=bestsellers?aff=creativetim&utm_campaign=blackfriday2021&utm_source=creativetim&utm_medium=referral)
 
+🎁 [Taskade | 30% OFF 🔥– Taskade Genesis turns one prompt into a working app; Taskade EVE agents, tasks, notes, and automations run in one workspace (code CYBER at checkout on yearly plans for new subscribers through Dec 31, 2026)](https://www.taskade.com/pricing)
+
